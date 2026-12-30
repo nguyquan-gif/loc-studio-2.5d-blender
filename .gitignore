@@ -1,0 +1,42 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+**/kaggle.json
+*.pem
+*.key
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+
+# Generated media and Blender projects
+*.blend
+*.blend[0-9]*
+*.mp4
+*.mp3
+*.wav
+*.flac
+*.ass
+*.zip
+**/blender/chars/
+**/blender/tex/
+**/blender/renders/
+**/blender/frames*/
+**/tap2/build/
+**/words.json
+**/voice.json
+**/tap2.json
+**/frames.txt
+**/filters.txt
+vo/
+build/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
