@@ -4,7 +4,7 @@
 
 Nhân vật 2D cắt giấy trong bối cảnh 3D: dựng phòng, vẽ nhân vật, đặt đèn, chuyển camera và ghép phụ đề bằng code. Đây là bộ script Tập 1 + Tập 2 mình đã chia sẻ với cộng đồng, nay có một địa chỉ chính thức để tải, sửa lỗi và phát triển tiếp.
 
-- [Bài chia sẻ gốc trên Facebook](https://www.facebook.com/groups/1385451906420187/permalink/1721260039506037/)
+- [Fanpage chính chủ: Nhật Ký Sinh Tồn 15 Ngày Của Lộc](https://web.facebook.com/NhatKySinhTonLoc)
 - [Trang tổng hợp công cụ Loc Studio](https://locphat.io.vn/)
 - [Báo lỗi / góp ý](https://github.com/nguyquan-gif/loc-studio-2.5d-blender/issues)
 
